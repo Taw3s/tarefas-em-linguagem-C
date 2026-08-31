@@ -1,0 +1,70 @@
+# ==========================================================================
+# Exercícios em C — arquivos que não devem ir para o repositório
+# ==========================================================================
+
+# --- Credenciais e segredos -----------------------------------------------
+.env
+.env.*
+*.env
+secrets.*
+credentials.*
+*.pem
+*.key
+id_rsa
+id_rsa.*
+.netrc
+
+# --- Binários e artefatos de compilação -----------------------------------
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+a.out
+*.exe.stackdump
+
+# --- Depuração ------------------------------------------------------------
+*.pdb
+*.ilk
+*.idb
+*.su
+*.dSYM/
+core
+vgcore.*
+
+# --- Build ----------------------------------------------------------------
+build/
+bin/
+obj/
+CMakeFiles/
+CMakeCache.txt
+Makefile.local
+
+# --- Configuração local de ferramentas ------------------------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Temporários e backups ------------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.log
+
+# --- Cópias duplicadas do Windows -----------------------------------------
+* - Copia.*
+* - Copy.*
+*- Cópia.*
+
+# --- Lixo de sistema operacional ------------------------------------------
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
