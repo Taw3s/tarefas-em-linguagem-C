@@ -1,7 +1,7 @@
 # Tarefas em Linguagem C
 
-Exercícios de revisão de linguagem C feitos durante a graduação em Sistemas de
-Informação. São 21 arquivos independentes, cada um praticando um conceito
+Exercícios de revisão de linguagem C feitos durante a graduação em Engenharia de
+Software. São 21 arquivos independentes, cada um praticando um conceito
 específico da linguagem.
 
 ## Conteúdo
